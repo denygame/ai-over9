@@ -298,6 +298,14 @@ Every risky action asks for a confirmation button, and permissions are checked a
 ### On the Mac
 
 - **Night-shift lock screen:** while the Mac is locked and agents work, a full-screen view shows a large headline (AI at work, or the countdown to sleep), each session with the one that needs you lit up, recent activity (new prompts, approvals, finished turns), kept awake and fans, usage left and battery — on every display, with the password field left clear. Short opening and change animations, nothing that moves all night. The compact card is still available (Settings › Lock screen and AI screen).
+- **Seven looks:** Compact, Big number, Orbit, Night timeline, Terminal, Clock and Bento — the same information laid out differently (Settings › Lock screen and AI screen › Look). Pick the one you like to read from across the room.
+
+<p align="center">
+  <img src="images/lock-number.jpg" alt="Big number look" width="420">
+  <img src="images/lock-clock.jpg" alt="Clock look" width="420">
+  <br><sub>Two of the seven looks (sample data).</sub>
+</p>
+
 - **AI worked today:** how long your agents worked today — overlapping sessions count once, time waiting for approval does not — with the Claude / Codex split, at the top of the menu bar panel and on the lock screen and AI screen.
 - **AI screen:** the same view in a window on any display you choose, without locking — to keep an eye on the agents from a second screen: one button per display in the menu bar. Esc closes it.
 - **Several macOS accounts on one Mac:** each account can share a summary of its AI work (agents, projects, approvals, sleep countdown — never prompts or code) and sees the others' on its lock screen and AI screen. Off by default. One account never puts the Mac to sleep under another account's running agents.
@@ -356,7 +364,7 @@ Every version is published for all three at once. Windows and Linux share one ap
 | Away recap, night queue and handover, night timeline, week picture, supervisor, sounds, activity label | ✅ | ✅ ² |
 | Other agents from the process list | ✅ | — |
 | Fans, accounts sharing, menu bar apps, automations, devices | ✅ | — |
-| Lock screen view and AI screen | ✅ | ✅ AI screen (closing it locks the computer) ² |
+| Lock screen view and AI screen, seven looks | ✅ | ✅ AI screen with the same seven looks (closing it locks the computer) ² |
 | Signed automatic updates | ✅ | ✅ |
 
 ¹ Not yet verified on real Windows / Linux machines: a message for an open session may wait until its current turn ends; voice messages need a processor with AVX2 (x64) and are shown as not supported otherwise.
