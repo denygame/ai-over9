@@ -238,6 +238,9 @@ session in a folder inside the parent folder you chose — created if needed, ne
 | `/new <folder> [claude/codex] <task>` | Start a new session in a folder inside the allowed parent (Owner, unlocked) |
 | `/fans`, `/fans auto`, `/fans cool`, `/fans set <1/2/all> <rpm>` | Fan status, Automatic, cool now, constant speed (Owner, if allowed) |
 | `/mission`, `/missions`, `/report` | Tonight's work and its report |
+| `/recap` | What happened while you were away |
+| `/queue`, `/queue add <folder> <task>` | The night queue: list, add (Owner, unlocked) |
+| `/week` | The week in one picture (a text summary on Windows / Linux) |
 | `/battery`, `/power`, `/profile <name>` | Battery, power modes |
 | `/schedule`, `/automation`, `/run <name>` | Schedules and allowed automations |
 | `/devices`, `/device <name> on/off` | Smart devices |
@@ -255,6 +258,22 @@ Every risky action asks for a confirmation button, and permissions are checked a
 - **Other agents detected automatically** from their process: Cursor Agent, Gemini CLI, Qwen Code, Kimi CLI, Aider, OpenCode, Goose, Amp, Crush, Factory Droid (start, working, exit).
 - **"Why is my Mac awake?"** in plain words: which agents, which other apps, what still blocks sleep.
 - **Missions:** a night's work is grouped when you turn on *Finish, then sleep*, with a report at the end.
+
+### While you are away
+
+- **Recap:** when you come back (or with `/recap`) a short summary of what happened — sessions finished, approvals, limits, sleep — with project names only if you allow them.
+- **Night queue:** list tasks for the night; each starts in its folder when the previous one is done, and can hand over to the other agent when one hits a limit (off by default, one switch). Only you can add tasks; a task never starts while something waits for your approval.
+- **Night timeline:** one picture of the night — when each agent worked, waited, was limited, and when the Mac slept. Share it from the Agents page or Telegram.
+- **Week picture:** hours worked per day and per agent, with an **estimated** Claude API cost from public list prices. It is an estimate for models with a known price; Codex and unknown models are never priced.
+- **Supervisor (off by default):** if an agent stops with a question you did not need to answer, a local rule can send one short "continue" nudge, with a budget. Every nudge is labelled as automatic in the session.
+- **Sounds:** optional sounds and spoken alerts for approvals, finished work and limits, with their own quiet hours.
+- **What is it doing now:** a short label per session (reading, editing, running tests…) on the lock screen and AI screen. Only the kind of action is shown — never file names, prompts or code.
+
+<p align="center">
+  <img src="images/night-timeline.jpg" alt="Night timeline" width="420">
+  <img src="images/week-card.jpg" alt="Week picture" width="420">
+  <br><sub>Night timeline and week picture (sample data).</sub>
+</p>
 
 ### Quick actions
 
@@ -333,12 +352,16 @@ Every version is published for all three at once. Windows and Linux share one ap
 | Quick chat (/ask), voice messages, What's new and Feedback | ✅ | ✅ ¹ |
 | Keep awake, Finish then sleep | ✅ sleep | ✅ shut down, hibernate or sleep |
 | Usage limits and token totals | ✅ | ✅ |
-| Telegram remote and notifications | ✅ full command set | ✅ core commands |
+| Telegram remote and notifications | ✅ full command set | ✅ core commands, plus `/recap`, `/queue`, `/week` ² |
+| Away recap, night queue and handover, night timeline, week picture, supervisor, sounds, activity label | ✅ | ✅ ² |
 | Other agents from the process list | ✅ | — |
-| Fans, lock screen and AI screen, accounts sharing, menu bar apps, automations, devices | ✅ | — |
+| Fans, accounts sharing, menu bar apps, automations, devices | ✅ | — |
+| Lock screen view and AI screen | ✅ | ✅ AI screen (closing it locks the computer) ² |
 | Signed automatic updates | ✅ | ✅ |
 
 ¹ Not yet verified on real Windows / Linux machines: a message for an open session may wait until its current turn ends; voice messages need a processor with AVX2 (x64) and are shown as not supported otherwise.
+
+² New in 0.9.23 and not yet verified on real Windows / Linux machines: locking, sounds and speech, and notifications on the lock screen may behave differently per system.
 
 <p align="center">
   <img src="images/shot-windows.jpg" alt="AI Over9 for Windows" width="860">
