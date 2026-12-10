@@ -285,6 +285,14 @@ Mọi thao tác rủi ro đều cần bấm nút xác nhận, và quyền đư�
 ### Trên Mac
 
 - **Màn hình khoá "ca đêm":** khi Mac khoá và agent đang làm, giao diện toàn màn hình hiện tiêu đề lớn (AI đang làm việc, hoặc đếm ngược tới lúc ngủ), từng phiên với phiên cần bạn được làm nổi bật, hoạt động gần đây (prompt mới, cần duyệt, xong lượt), giữ máy thức và quạt, hạn mức còn lại và pin — trên mọi màn hình, vẫn chừa ô nhập mật khẩu. Hiệu ứng ngắn khi mở và khi có thay đổi, không có gì chuyển động suốt đêm. Kiểu thẻ gọn vẫn chọn được (Cài đặt › Màn hình khoá và màn hình AI).
+- **Bảy giao diện:** Gọn, Số lớn, Quỹ đạo, Dòng thời gian, Terminal, Đồng hồ và Bento — cùng thông tin, bố cục khác nhau (Cài đặt › Màn hình khoá và màn hình AI › Giao diện). Chọn kiểu bạn thích đọc từ xa.
+
+<p align="center">
+  <img src="images/lock-number-vi.jpg" alt="Giao diện Số lớn" width="420">
+  <img src="images/lock-clock-vi.jpg" alt="Giao diện Đồng hồ" width="420">
+  <br><sub>Hai trong bảy giao diện (dữ liệu mẫu).</sub>
+</p>
+
 - **AI đã làm việc hôm nay:** các agent đã làm bao lâu trong ngày — nhiều phiên chạy cùng lúc chỉ tính một lần, thời gian chờ duyệt không tính — chia theo Claude / Codex, ở đầu bảng menu bar, trên màn hình khoá và màn hình AI.
 - **Màn hình AI:** cùng giao diện đó trong một cửa sổ trên màn hình bạn chọn, không cần khoá máy — để theo dõi agent từ màn hình phụ: mỗi màn hình một nút trên thanh menu. Bấm Esc để đóng.
 - **Nhiều tài khoản macOS trên một máy:** mỗi tài khoản có thể chia sẻ bản tóm tắt việc AI đang làm (agent, dự án, chờ duyệt, đếm ngược ngủ — không bao giờ có prompt hay code) và thấy của các tài khoản khác trên màn hình khoá và màn hình AI. Mặc định tắt. Một tài khoản không bao giờ cho máy ngủ khi agent của tài khoản khác đang chạy.
@@ -342,7 +350,7 @@ Mỗi phiên bản được phát hành cho cả ba cùng lúc. Windows và Linu
 | Tóm tắt khi vắng mặt, hàng đợi đêm và chuyển agent, dòng thời gian đêm, hình tuần, giám sát, âm thanh, nhãn đang làm gì | ✅ | ✅ ² |
 | Agent khác qua danh sách tiến trình | ✅ | — |
 | Quạt, chia sẻ giữa tài khoản, app thanh menu, tự động hoá, thiết bị | ✅ | — |
-| Màn hình khoá và màn hình AI | ✅ | ✅ màn hình AI (đóng thì khoá máy) ² |
+| Màn hình khoá và màn hình AI, bảy giao diện | ✅ | ✅ màn hình AI với cùng bảy giao diện (đóng thì khoá máy) ² |
 | Tự cập nhật có chữ ký | ✅ | ✅ |
 
 ¹ Chưa kiểm chứng trên máy Windows / Linux thật: tin gửi cho phiên đang mở có thể phải chờ tới khi xong lượt hiện tại; tin nhắn thoại cần bộ xử lý có AVX2 (x64), nếu không sẽ hiện là không hỗ trợ.
