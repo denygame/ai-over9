@@ -225,6 +225,9 @@ một thư mục nằm trong thư mục cha bạn đã chọn — chưa có thì
 | `/new <thư mục> [claude/codex] <việc>` | Mở phiên mới trong thư mục nằm trong thư mục cha được phép (Chủ sở hữu, đã mở khoá) |
 | `/fans`, `/fans auto`, `/fans cool`, `/fans set <1/2/all> <rpm>` | Quạt: trạng thái, Tự động, làm mát ngay, tốc độ cố định (Chủ sở hữu, nếu cho phép) |
 | `/mission`, `/missions`, `/report` | Việc của đêm nay và báo cáo |
+| `/recap` | Chuyện gì đã xảy ra khi bạn vắng mặt |
+| `/queue`, `/queue add <thư mục> <việc>` | Hàng đợi ban đêm: xem, thêm (Chủ sở hữu, đã mở khoá) |
+| `/week` | Cả tuần trong một tấm hình (Windows / Linux: bản tóm tắt chữ) |
 | `/battery`, `/power`, `/profile <tên>` | Pin, chế độ nguồn |
 | `/schedule`, `/automation`, `/run <tên>` | Lịch và tự động hoá được phép |
 | `/devices`, `/device <tên> on/off` | Thiết bị thông minh |
@@ -242,6 +245,22 @@ Mọi thao tác rủi ro đều cần bấm nút xác nhận, và quyền đư�
 - **Agent khác được nhận diện tự động** qua tiến trình: Cursor Agent, Gemini CLI, Qwen Code, Kimi CLI, Aider, OpenCode, Goose, Amp, Crush, Factory Droid (bắt đầu, đang làm, thoát).
 - **"Vì sao Mac đang thức?"** giải thích dễ hiểu: agent nào, app nào khác, còn gì chặn máy ngủ.
 - **Nhiệm vụ:** công việc trong đêm được gom lại khi bật *Xong việc rồi ngủ*, có báo cáo khi xong.
+
+### Khi bạn vắng mặt
+
+- **Tóm tắt khi quay lại:** khi bạn trở lại (hoặc gõ `/recap`) có bản tóm tắt ngắn: phiên đã xong, yêu cầu duyệt, hạn mức, giấc ngủ — chỉ hiện tên dự án nếu bạn cho phép.
+- **Hàng đợi ban đêm:** liệt kê các việc cho đêm; mỗi việc chạy trong thư mục của nó khi việc trước xong, và có thể chuyển sang agent kia khi một bên hết hạn mức (mặc định tắt, một công tắc). Chỉ bạn thêm được việc; việc không bao giờ bắt đầu khi đang có gì chờ bạn duyệt.
+- **Dòng thời gian đêm:** một tấm hình về đêm qua — mỗi agent làm việc, chờ, bị giới hạn lúc nào và Mac ngủ lúc nào. Chia sẻ từ trang Agent hoặc Telegram.
+- **Hình tuần:** số giờ làm việc mỗi ngày và mỗi agent, kèm chi phí API Claude **ước tính** theo bảng giá công khai. Đó chỉ là ước tính cho model có giá đã biết; Codex và model lạ không bao giờ được tính giá.
+- **Giám sát (mặc định tắt):** nếu agent dừng lại để hỏi một điều không cần bạn trả lời, một quy tắc cục bộ có thể gửi đúng một tin "tiếp tục" ngắn, có giới hạn số lần. Mỗi tin đều được gắn nhãn là tự động trong phiên.
+- **Âm thanh:** âm báo và đọc to tuỳ chọn cho yêu cầu duyệt, việc xong và hạn mức, có giờ yên lặng riêng.
+- **Đang làm gì:** nhãn ngắn cho từng phiên (đọc, sửa, chạy test…) trên màn hình khoá và màn hình AI. Chỉ hiện loại thao tác — không bao giờ hiện tên file, prompt hay mã.
+
+<p align="center">
+  <img src="images/night-timeline-vi.jpg" alt="Dòng thời gian đêm" width="420">
+  <img src="images/week-card-vi.jpg" alt="Hình tuần" width="420">
+  <br><sub>Dòng thời gian đêm và hình tuần (dữ liệu mẫu).</sub>
+</p>
 
 ### Thao tác nhanh
 
@@ -319,12 +338,16 @@ Mỗi phiên bản được phát hành cho cả ba cùng lúc. Windows và Linu
 | Chat nhanh (/ask), tin nhắn thoại, Có gì mới và Góp ý | ✅ | ✅ ¹ |
 | Giữ thức, Xong việc rồi ngủ | ✅ ngủ | ✅ tắt máy, ngủ đông hoặc ngủ |
 | Hạn mức và lượng token | ✅ | ✅ |
-| Điều khiển và thông báo qua Telegram | ✅ đầy đủ lệnh | ✅ các lệnh chính |
+| Điều khiển và thông báo qua Telegram | ✅ đầy đủ lệnh | ✅ các lệnh chính, thêm `/recap`, `/queue`, `/week` ² |
+| Tóm tắt khi vắng mặt, hàng đợi đêm và chuyển agent, dòng thời gian đêm, hình tuần, giám sát, âm thanh, nhãn đang làm gì | ✅ | ✅ ² |
 | Agent khác qua danh sách tiến trình | ✅ | — |
-| Quạt, màn hình khoá và màn hình AI, chia sẻ giữa tài khoản, app thanh menu, tự động hoá, thiết bị | ✅ | — |
+| Quạt, chia sẻ giữa tài khoản, app thanh menu, tự động hoá, thiết bị | ✅ | — |
+| Màn hình khoá và màn hình AI | ✅ | ✅ màn hình AI (đóng thì khoá máy) ² |
 | Tự cập nhật có chữ ký | ✅ | ✅ |
 
 ¹ Chưa kiểm chứng trên máy Windows / Linux thật: tin gửi cho phiên đang mở có thể phải chờ tới khi xong lượt hiện tại; tin nhắn thoại cần bộ xử lý có AVX2 (x64), nếu không sẽ hiện là không hỗ trợ.
+
+² Mới từ 0.9.23 và chưa kiểm chứng trên máy Windows / Linux thật: việc khoá máy, âm thanh và giọng đọc, thông báo trên màn hình khoá có thể khác nhau tuỳ hệ thống.
 
 <p align="center">
   <img src="images/shot-windows.jpg" alt="AI Over9 trên Windows" width="860">
