@@ -43,8 +43,8 @@ Everything runs locally. No account, no analytics — only an anonymous daily in
 </p>
 
 <p align="center">
-  <img src="images/demo-telegram.gif" alt="Demo: three agent sessions on a Mac, one Telegram chat receiving their answers and sending replies into each session" width="860">
-  <br><sub>▶️ 36-second animated demo with sample data — <a href="media/ai-over9-telegram-demo.mp4">watch in full HD</a>. Three sessions, two agents, one chat.</sub>
+  <img src="images/demo-telegram.gif" alt="Demo: the real AI Over9 window while two agent sessions run, a permission request and a usage limit, with the matching Telegram chat beside it" width="860">
+  <br><sub>▶️ 38-second demo with sample data and sound — <a href="media/ai-over9-telegram-demo.mp4">watch in full HD</a>. The real app window next to the Telegram chat: sessions start, one asks permission, a usage limit hits and lifts, everything finishes.</sub>
 </p>
 
 **📖 Guides:** [Connect Claude Code and Codex](docs/connect-agents.md) · [Telegram and chatting with agents](docs/telegram.md) · [Performance: CPU and memory](docs/benchmark.md)
