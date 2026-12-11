@@ -38,8 +38,8 @@ AI agents now work for hours, in several sessions, in several projects at once. 
 Everything runs locally. No account, no analytics — only an anonymous daily install count (see [Privacy](#privacy-and-security)).
 
 <p align="center">
-  <a href="media/ai-over9-launch.mp4"><img src="images/launch-video.jpg" alt="AI Over9 in 60 seconds: lock screen, approvals and questions from Telegram, then the Mac sleeps" width="860"></a>
-  <br><sub>🎬 <b>AI Over9 in 60 seconds</b> (sample data, with sound) — <a href="media/ai-over9-launch.mp4">play the video</a> · <a href="media/ai-over9-launch-vi.mp4">Vietnamese version</a></sub>
+  <a href="media/ai-over9-launch.mp4"><img src="images/launch-video.jpg" alt="AI Over9 in about a minute: the real app, approvals from Telegram, the lock screen in seven looks, and the guard rails" width="860"></a>
+  <br><sub>🎬 <b>AI Over9 in about a minute</b> (real app footage with sample data, with sound) — <a href="media/ai-over9-launch.mp4">play the video</a> · <a href="media/ai-over9-launch-vi.mp4">Vietnamese version</a></sub>
 </p>
 
 <p align="center">
