@@ -43,8 +43,8 @@ Mọi thứ chạy trên máy bạn. Không tài khoản, không analytics — c
 </p>
 
 <p align="center">
-  <img src="images/demo-telegram.gif" alt="Demo: ba phiên agent trên Mac, một cuộc chat Telegram nhận câu trả lời và gửi tin reply vào đúng từng phiên" width="860">
-  <br><sub>▶️ Demo động 36 giây với dữ liệu mẫu (tiếng Anh) — <a href="media/ai-over9-telegram-demo.mp4">xem bản Full HD</a>. Ba phiên, hai agent, một cuộc chat.</sub>
+  <img src="images/demo-telegram-vi.gif" alt="Demo: cửa sổ AI Over9 thật khi hai phiên agent chạy, xin quyền và chạm hạn mức, cùng cuộc chat Telegram tương ứng" width="860">
+  <br><sub>▶️ Demo 38 giây với dữ liệu mẫu và âm thanh — <a href="media/ai-over9-telegram-demo-vi.mp4">xem bản Full HD</a>. Cửa sổ app thật cạnh cuộc chat Telegram: phiên bắt đầu, một phiên xin quyền, hạn mức chạm rồi mở lại, mọi việc xong.</sub>
 </p>
 
 
